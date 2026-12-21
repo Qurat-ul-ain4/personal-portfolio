@@ -1,32 +1,11 @@
-# 🌐 Personal Portfolio Website
+# Qurat ul ain Inam · Portfolio
 
-A premium, dark-themed responsive portfolio website built from scratch using **HTML5** and **CSS3**. 
+[Visit the portfolio](https://quratulain-portfolio1.netlify.app/)
 
-This website serves as my digital resume to host my academic background, technical skills, and professional experiences in one place.
+My personal site brings together Python projects, campus web applications and experience in digital marketing and writing. It is a single responsive page built with semantic HTML, CSS Grid and Flexbox.
 
----
+## Local preview
 
-## 🚀 Live Demo
-> 🔗 **[Click Here to View My Live Portfolio](https://quratulain-portfolio1.netlify.app/)** 
+Open `index.html` in a browser or run `python -m http.server 8000` and visit [localhost](http://localhost:8000). No build step or API key is required.
 
----
-
-## 🎯 Key Features
-*   **Dual-Profile Showcase:** Highlights both my Computer Science engineering background and my 1+ year experience in Digital Marketing & Content Writing.
-*   **Glassmorphism Design:** Modern UI with smooth transitions and a premium dark aesthetic.
-*   **Project Integration:** Directly links to my featured works, including my **8-Puzzle Solver AI** project.
-*   **Fully Responsive:** Optimized for both desktop and mobile screens.
-
----
-
-## 🛠️ Technologies Used
-- **HTML5:** For structured semantic web markup.
-- **CSS3:** For custom styling, layouts (Flexbox & Grid), and modern animations.
-
----
-
-## 📂 How to Run Locally
-1. Clone this repository.
-2. Open `index.html` in any modern web browser.
-
----
+Edit `index.html` for project descriptions and links. Layout, typography, keyboard focus and small-screen styles live in `style.css`.
