@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>8-Puzzle Lab · Qurat ul ain Inam</title>
+    <meta
+      name="description"
+      content="Solve a sliding tile puzzle and compare A*, breadth-first and depth-first search in your browser."
+    />
+    <link rel="stylesheet" href="puzzle.css" />
+    <script defer src="search.js"></script>
+    <script defer src="lab.js"></script>
+  </head>
+  <body>
+    <header>
+      <a href="https://quratulain-portfolio1.netlify.app/#projects"
+        >← Qurat ul ain Inam</a
+      ><a href="https://github.com/Qurat-ul-ain4/8-Puzzle-Solver-AI"
+        >Python source ↗</a
+      >
+    </header>
+    <main>
+      <small>ALGORITHM LAB &nbsp; / &nbsp; 01</small>
+      <h1>8-Puzzle Solver<span>.</span></h1>
+      <p>
+        Slide the tiles into order, 1 through 8, with the empty space at the
+        bottom right. Or watch a search algorithm solve it.
+      </p>
+      <div class="lab">
+        <section class="play" aria-label="Board">
+          <div class="row">
+            <b id="moves">0 moves</b><button id="reset">Reset</button
+            ><button id="shuffle">Shuffle ↻</button>
+          </div>
+          <div id="board" aria-label="Puzzle board"></div>
+          <div id="notice" role="status">
+            Tap a tile next to the empty space.
+          </div>
+          <details>
+            <summary>Enter a custom board</summary>
+            <form>
+              <label for="entry"
+                >Nine digits in row order, using 0 for the blank</label
+              >
+              <div class="row">
+                <input
+                  id="entry"
+                  value="136502478"
+                  maxlength="24"
+                  inputmode="numeric"
+                  required
+                /><button>Load</button>
+              </div>
+            </form>
+          </details>
+        </section>
+        <section class="controls">
+          <h2>Explore the search</h2>
+          <label for="method">Algorithm</label>
+          <select id="method">
+            <option value="astar">A* · Manhattan distance</option>
+            <option value="bfs">Breadth-first search</option>
+            <option value="dfs">Depth-first search</option>
+          </select>
+          <p id="hint"></p>
+          <div class="row">
+            <button id="solve" class="primary">Solve</button
+            ><button id="compare">Compare all</button>
+          </div>
+          <div id="playback" hidden>
+            <div class="row">
+              <button id="prev" aria-label="Previous step">←</button
+              ><button id="play">Play</button
+              ><button id="next" aria-label="Next step">→</button
+              ><output id="position"></output>
+            </div>
+            <input
+              type="range"
+              id="positionSlider"
+              min="0"
+              value="0"
+              aria-label="Solution step"
+            />
+          </div>
+          <table>
+            <caption>
+              Current search
+            </caption>
+            <thead>
+              <tr>
+                <th>Method</th>
+                <th>Moves</th>
+                <th>Expanded</th>
+                <th>Time (ms)</th>
+              </tr>
+            </thead>
+            <tbody id="stats"></tbody>
+          </table>
+          <p class="note">
+            Expanded counts how many boards the algorithm checked for new moves.
+            Timing depends on your device. Run a comparison to replay any of the
+            three paths.
+          </p>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

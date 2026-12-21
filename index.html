@@ -1,106 +1,358 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Qurat ul ain Inam | Computer Science &amp; Web Development</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-    <!-- Header / Navigation -->
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Qurat ul ain Inam · Python, AI &amp; web development</title>
+    <meta
+      name="description"
+      content="Explore Qurat ul ain Inam’s work in applied AI and web development, from phishing detection to an interactive search algorithm lab. Computer Science at UET Mardan, Pakistan."
+    />
+    <meta property="og:title" content="Qurat ul ain Inam · Portfolio" />
+    <meta
+      property="og:description"
+      content="Try PhishGuard AI, solve the 8-puzzle and explore my web projects."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://quratulain-portfolio1.netlify.app/"
+    />
+    <meta name="theme-color" content="#f8f7ef" />
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body id="home">
+    <a class="skip" href="#projects">Skip to projects</a>
     <header>
-        <div class="logo">Qurat ul ain Inam</div>
-        <nav>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
+      <div class="wrap bar">
+        <a class="brand" href="#home"
+          ><img src="mark.svg" width="38" height="38" alt="" />Qurat Inam</a
+        >
+        <nav id="nav" aria-label="Main">
+          <a href="#projects">Projects</a><a href="#about">About</a
+          ><a href="#skills">Skills</a><a href="#experience">Experience</a
+          ><a href="#contact">Contact</a>
         </nav>
+        <a class="pill border" href="Qurat-Inam-CV.pdf" download
+          >Download CV ↓</a
+        ><button id="menu" aria-expanded="false" aria-controls="nav">
+          Menu
+        </button>
+      </div>
     </header>
-
-    <!-- Hero Section -->
-    <section id="about" class="hero">
-        <h1>Hi, I'm <span class="highlight">Qurat ul ain Inam</span> 👋</h1>
-        <h2>Computer Science at UET Mardan · Python &amp; Web Development</h2>
-        <p>I build tools for checking suspicious links, comparing search algorithms and organizing campus events. I also work in digital marketing and content writing.</p>
-        <a href="#projects" class="btn">Explore My Work</a>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills-section">
-        <h2>What I Do</h2>
-        <div class="skills-grid">
-            <div class="skill-card">
-                <h3>💻 Tech & Development</h3>
-                <p>I use Python, C++, SQL, HTML, CSS and JavaScript. I’m currently learning PHP.</p>
-            </div>
-            <div class="skill-card">
-                <h3>📈 Digital Marketing & BD</h3>
-                <p>Lead generation, social media strategy, and business development. Creating conversations that convert.</p>
-            </div>
-            <div class="skill-card">
-                <h3>✍️ Content Writing & AI</h3>
-                <p>I write web content and turn technical topics into clear, practical explanations.</p>
-            </div>
+    <main>
+      <section class="wrap hero">
+        <div>
+          <span class="available">Open to remote internships</span>
+          <h1>Qurat ul ain<br /><em>Inam</em><span>.</span></h1>
+          <h2>Computer Science student at UET Mardan</h2>
+          <p>
+            I build Python tools and web apps that explain their decisions. Try
+            a phishing check or watch three algorithms solve the same puzzle.
+          </p>
+          <div class="actions">
+            <a class="pill primary" href="#projects">Explore projects ↓</a
+            ><a class="textlink" href="https://github.com/Qurat-ul-ain4"
+              >GitHub ↗</a
+            >
+          </div>
         </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects-section">
-        <h2>Featured Work & Projects</h2>
-        <div class="projects-grid">
-            
-            <div class="project-card">
-                <span class="category">Security / Python</span>
-                <h3>PhishGuard AI</h3>
-                <p>Check a public link and see how its hostname, page structure and reputation affect the result.</p>
-                <a class="project-link" href="https://phishguard-ai-argaof9kdvyxmvnwudyndg.streamlit.app/">Try the scanner →</a>
-                <a class="project-link" href="https://github.com/Qurat-ul-ain4/PhishGuard-AI">Source code →</a>
-            </div>
-            <div class="project-card">
-                <span class="category">AI / Python</span>
-                <h3>8-Puzzle Solver AI</h3>
-                <p>An AI semester project implementing BFS, DFS, and A* Search algorithms in Python with a detailed performance and time complexity comparison.</p>
-                <a href="https://github.com/Qurat-ul-ain4/8-Puzzle-Solver-AI" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub →</a>
-            </div>
-
-            <div class="project-card">
-                <span class="category">Web / Bootstrap</span>
-                <h3>Student Activities Portal</h3>
-                <p>A responsive directory with campus events, a schedule and a registration preview.</p>
-                <a class="project-link" href="https://github.com/Qurat-ul-ain4/UET-Mardan-Student-Activities-Portal">View on GitHub →</a>
-            </div>
-            <div class="project-card">
-                <span class="category">Web / JavaScript</span>
-                <h3>Event Registration</h3>
-                <p>Validate sample entries, choose an event and update the attendee list without a page refresh.</p>
-                <a class="project-link" href="https://github.com/Qurat-ul-ain4/UET-Mardan-Event-Registration-Portal">View on GitHub →</a>
-            </div>
-            <!-- Project 3: Seminar -->
-            <div class="project-card">
-                <span class="category">Community</span>
-                <h3>Freelancing & AI Seminar</h3>
-                <p>Conducted a practical freelancing session at Abdul Wali Khan University Mardan, teaching students how to leverage English skills and AI tools for online earning.</p>
-                <a href="https://www.linkedin.com/in/qurat-ul-ain-inam-6031a6294/" target="_blank" rel="noopener noreferrer" class="project-link">See on LinkedIn →</a>
-            </div>
-
+        <a class="illustration" href="puzzle/"
+          ><img
+            src="board.svg"
+            alt="Isometric sliding puzzle with a raised orange tile"
+            width="580"
+            height="485"
+          /><span>Play the 8-puzzle <b>↗</b></span></a
+        >
+      </section>
+      <section class="wrap section" id="projects">
+        <div class="title">
+          <div>
+            <small>01 &nbsp; / &nbsp; PROJECTS</small>
+            <h2>Selected <em>work</em></h2>
+          </div>
+          <a
+            class="textlink"
+            href="https://github.com/Qurat-ul-ain4?tab=repositories"
+            >All repositories ↗</a
+          >
         </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact-section">
-        <h2>Let's Make Things Happen!</h2>
-        <p>Whether you're looking for a technical collaborator, a content strategist, or want to discuss full-time freelance opportunities, my inbox is always open.</p>
-        <a href="https://www.linkedin.com/in/qurat-ul-ain-inam-6031a6294/" target="_blank" rel="noopener noreferrer" class="btn">Connect on LinkedIn</a>
-        <a href="https://www.facebook.com/qurat.ul.ain.inam.2025" target="_blank" rel="noopener noreferrer" class="btn">Connect on Facebook</a>
-        <a href="https://www.instagram.com/quratulaininam4/" target="_blank" rel="noopener noreferrer" class="btn">Connect on Instagram</a>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 Qurat ul ain Inam. Built with ❤️ | CS at UET Mardan</p>
+        <div class="cards">
+          <article>
+            <a
+              class="art dark"
+              href="https://phishguard-ai-argaof9kdvyxmvnwudyndg.streamlit.app/"
+              aria-label="Launch PhishGuard AI"
+            >
+              <svg viewBox="0 0 450 230" aria-hidden="true" fill="none">
+                <g stroke="#82eec6" opacity=".48">
+                  <circle cx="225" cy="115" r="104" stroke-dasharray="2 6" />
+                  <circle cx="225" cy="115" r="86" />
+                  <path
+                    d="M0 78H97L132 113H170M450 141H352L307 96H267M40 159H98L123 134M410 65H348L330 83"
+                  />
+                </g>
+                <g fill="#beffd4">
+                  <circle cx="97" cy="78" r="4" />
+                  <circle cx="98" cy="159" r="4" />
+                  <circle cx="348" cy="65" r="4" />
+                  <circle cx="352" cy="141" r="4" />
+                </g>
+                <path
+                  d="M225 46L280 68V110Q280 156 225 185Q170 156 170 110V68Z"
+                  stroke="#99eecd"
+                  stroke-width="3"
+                  fill="#104738"
+                />
+                <path fill="#286652" d="M225 53L273 73V110Q273 150 225 177Z" />
+                <path
+                  d="M200 111L218 129L252 93"
+                  stroke="#cdff9d"
+                  stroke-width="9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                /></svg
+            ></a>
+            <div class="copy">
+              <small>Python · Streamlit · Machine learning</small>
+              <h3>PhishGuard AI</h3>
+              <p>
+                A long profile URL can look suspicious. I separated hostname
+                patterns from tracking parameters and added page analysis so
+                users can see the evidence behind each warning.
+              </p>
+              <div class="actions">
+                <a
+                  href="https://phishguard-ai-argaof9kdvyxmvnwudyndg.streamlit.app/"
+                  >Live scanner ↗</a
+                ><a href="https://github.com/Qurat-ul-ain4/PhishGuard-AI"
+                  >Source ↗</a
+                ><a
+                  href="https://github.com/Qurat-ul-ain4/PhishGuard-AI/blob/main/PROJECT_REPORT.md"
+                  >Results ↗</a
+                >
+              </div>
+            </div>
+          </article>
+          <article>
+            <a href="puzzle/" class="art peach" aria-label="Open puzzle lab"
+              ><div class="mini" aria-hidden="true">
+                <b>1</b><b>3</b><b>6</b><b>5</b><i></i><b>2</b><b>4</b><b>7</b
+                ><b>8</b>
+              </div></a
+            >
+            <div class="copy">
+              <small>Python · JavaScript · Search algorithms</small>
+              <h3>8-Puzzle Lab</h3>
+              <p>
+                Why can a two-move puzzle take thousands of steps? I built a
+                solver that lets you compare BFS, DFS and A* on one board, then
+                replay each path.
+              </p>
+              <div class="actions">
+                <a href="puzzle/">Try the solver ↗</a
+                ><a href="https://github.com/Qurat-ul-ain4/8-Puzzle-Solver-AI"
+                  >Source ↗</a
+                >
+              </div>
+            </div>
+          </article>
+          <article>
+            <a
+              href="demos/activities.html"
+              class="art sage"
+              aria-label="Open student activities demo"
+              ><div class="ticket" aria-hidden="true">
+                <small>UET MARDAN &nbsp; / &nbsp; CAMPUS</small
+                ><strong>Speed Coding</strong
+                ><span>15 OCT &nbsp; · &nbsp; CS LAB 01</span>
+              </div></a
+            >
+            <div class="copy">
+              <small>HTML · Bootstrap · JavaScript</small>
+              <h3>Student Activities Portal</h3>
+              <p>
+                A campus event directory that brings dates, venues and
+                registration previews together. Choose a sample event to see the
+                schedule without submitting personal data.
+              </p>
+              <div class="actions">
+                <a href="demos/activities.html">Explore demo ↗</a
+                ><a
+                  href="https://github.com/Qurat-ul-ain4/UET-Mardan-Student-Activities-Portal"
+                  >Source ↗</a
+                >
+              </div>
+            </div>
+          </article>
+          <article>
+            <a
+              href="demos/registration.html"
+              class="art sky"
+              aria-label="Open registration demo"
+              ><div class="entry" aria-hidden="true">
+                <b>Event registration</b><span>Web development workshop</span
+                ><strong>✓ &nbsp; Attendee added</strong>
+              </div></a
+            >
+            <div class="copy">
+              <small>JavaScript · jQuery · Bootstrap</small>
+              <h3>Event Registration</h3>
+              <p>
+                A form that checks entries and updates the attendee list without
+                a refresh. Names render as plain text, and sample data stays in
+                the browser.
+              </p>
+              <div class="actions">
+                <a href="demos/registration.html">Try the form ↗</a
+                ><a
+                  href="https://github.com/Qurat-ul-ain4/UET-Mardan-Event-Registration-Portal"
+                  >Source ↗</a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="about" class="wrap section split">
+        <div>
+          <small>02 &nbsp; / &nbsp; ABOUT</small>
+          <h2>Behind the <em>work</em></h2>
+        </div>
+        <div>
+          <p class="lead">
+            I’m a computer science undergraduate in Mardan, Pakistan. My
+            background in design, writing and marketing shapes how I build
+            software.
+          </p>
+          <p>
+            I like working on the point where an algorithm meets a person. If a
+            scanner raises a warning, I want the user to know why. If two
+            algorithms solve a puzzle differently, I want the difference to be
+            visible.
+          </p>
+          <h3>Education</h3>
+          <p>
+            BS Computer Science · In progress<br />University of Engineering and
+            Technology, Mardan
+          </p>
+          <h3>Community</h3>
+          <p>
+            I led a freelancing and AI seminar at Abdul Wali Khan University
+            Mardan, sharing ways students can use their English skills and AI
+            tools in freelance work.
+          </p>
+        </div>
+      </section>
+      <section id="skills" class="section wrap">
+        <small>03 &nbsp; / &nbsp; SKILLS</small>
+        <h2>My <em>toolkit</em></h2>
+        <div class="skills">
+          <div>
+            <h3>Software &amp; AI</h3>
+            <p>
+              Python, C++, C, SQL, object-oriented programming, scikit-learn,
+              XGBoost and Streamlit
+            </p>
+          </div>
+          <div>
+            <h3>Web development</h3>
+            <p>
+              HTML, CSS, JavaScript, Bootstrap, jQuery, Git and GitHub.
+              Currently learning PHP.
+            </p>
+          </div>
+          <div>
+            <h3>Design &amp; communication</h3>
+            <p>
+              Graphic design, content writing, digital marketing, market
+              research and client outreach
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="section wrap split" id="experience">
+        <div>
+          <small>04 &nbsp; / &nbsp; EXPERIENCE</small>
+          <h2>Work <em>history</em></h2>
+        </div>
+        <div class="history">
+          <div>
+            <small>Nov 2025 – Aug 2026</small>
+            <h3>Graphic Designer · Kare Kamal</h3>
+            <p>
+              Designed graphics using typography, colour and layout to
+              communicate the organization’s messages.
+            </p>
+          </div>
+          <div>
+            <small>Jun – Sep 2025</small>
+            <h3>Business Development Executive · In Media Marketing</h3>
+            <p>
+              Identified potential clients and explained the agency’s services
+              in outreach conversations.
+            </p>
+          </div>
+          <div>
+            <small>Jan – Apr 2025</small>
+            <h3>Digital Marketing Manager · XSol AI</h3>
+            <p>
+              Managed digital marketing and how the company presented its
+              services to prospective clients online.
+            </p>
+          </div>
+          <div>
+            <small>Mar 2024 – Jan 2025</small>
+            <h3>Business Development Manager · SAINCUBE</h3>
+            <p>
+              Researched markets, followed up on B2B opportunities and supported
+              partnerships across the UK, Australia and Pakistan.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <small>05 &nbsp; / &nbsp; CONTACT</small>
+        <h2>Let’s <em>connect.</em></h2>
+        <p>
+          I'm looking for remote internships in software development, web
+          development and applied AI. Reach me on LinkedIn to discuss a role or
+          project.
+        </p>
+        <div class="actions">
+          <a class="pill" href="https://www.linkedin.com/in/qurat-ul-ain-inam/"
+            >Message on LinkedIn ↗</a
+          ><a href="https://github.com/Qurat-ul-ain4">GitHub ↗</a
+          ><a href="Qurat-Inam-CV.pdf" download>Download CV ↓</a>
+        </div>
+        <div class="bottom">
+          <span>© 2026 Qurat ul ain Inam</span
+          ><a href="https://www.instagram.com/quratulaininam4/">Instagram</a
+          ><a href="https://www.facebook.com/qurat.ul.ain.inam.2025">Facebook</a
+          ><a href="#home">Back to top ↑</a>
+        </div>
+      </div>
     </footer>
-
-</body>
+    <script>
+      const menu = document.querySelector("#menu"),
+        nav = document.querySelector("#nav");
+      function toggle(value) {
+        nav.classList.toggle("open", value);
+        menu.setAttribute("aria-expanded", String(value));
+        menu.textContent = value ? "Close" : "Menu";
+      }
+      menu.onclick = () => toggle(!nav.classList.contains("open"));
+      nav.onclick = () => toggle(false);
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && nav.classList.contains("open")) {
+          toggle(false);
+          menu.focus();
+        }
+      });
+    </script>
+  </body>
 </html>
